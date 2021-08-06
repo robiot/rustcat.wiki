@@ -35,6 +35,16 @@ bash <(curl -s https://raw.githubusercontent.com/robiot/rustcat/main/install.sh)
 sudo rm -rf /usr/local/bin/rc
 ```
 <br>
+
+### Compile yourself
+To compile yourself
+
+Download the source, cd into the dir and run
+```
+cargo build --release
+```
+*The executable will be placed in ./target/release/rc*
+
 <br>
 
 *If you want it on windows you need to remove everything related to termion, rustyline, unix, reverse shell from the source*
