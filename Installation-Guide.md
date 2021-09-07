@@ -7,10 +7,8 @@ cargo install rustcat
 ```
 
 ### Kali/Debian
-```
-wget https://github.com/robiot/rustcat/releases/latest/download/rustcat_amd64.deb
-sudo apt install ./rustcat_amd64.deb
-```
+1. Download latest .deb file from [Here](https://github.com/robiot/rustcat/releases/latest)
+2. Run `sudo apt install ./the-deb-file.deb`
 
 ### Arch
 ```
