@@ -23,18 +23,6 @@ Or with yay:
 yay -S rustcat
 ```
 
-
-### Other:
-#### This is currently not working!
-*This will install in /usr/local/bin*\
-*Make sure the /usr/local/bin is in your path*
-```
-bash <(curl -s https://raw.githubusercontent.com/robiot/rustcat/main/install.sh)
-```
-*To uninstall*
-```
-sudo rm -rf /usr/local/bin/rc
-```
 <br>
 
 ### Compile yourself
@@ -48,4 +36,4 @@ cargo build --release
 
 <br>
 
-*If you want it on windows you need to remove everything related to termion, rustyline, unix, reverse shell from the source*
+*If you want it on windows you need to remove everything related to termion, unix & reverse shell from the source since its not made to work with windows yet :)*
