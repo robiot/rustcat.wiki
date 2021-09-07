@@ -25,6 +25,7 @@ yay -S rustcat
 
 
 ### Other:
+#### This is currently not working!
 *This will install in /usr/local/bin*\
 *Make sure the /usr/local/bin is in your path*
 ```
