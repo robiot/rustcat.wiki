@@ -21,7 +21,7 @@ rc -lp 55660
 -p : Only specify port, defaults ip to localhost
 ```
 
-### Listen to port 55660 on localhost with builtin command history :
+### Listen to port 55660 on localhost with command history & command completion:
 ```
 rc -lHp 55660
 ```
@@ -29,15 +29,6 @@ rc -lHp 55660
 -l : Listen Mode
 -p : Only specify port, defaults ip to localhost
 -H : Enables command history
-```
-
-### Listen to port 55660 on localhost with stty command history :
-```
-stty cbreak -echo && rc -lp 55660
-```
-```
--l : Listen Mode
--p : Only specify port, defaults ip to localhost
 ```
 
 ### Listen to port 55660 on localhost udp :
