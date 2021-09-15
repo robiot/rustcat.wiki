@@ -32,7 +32,3 @@ Download the source, cd into the dir and run
 cargo build --release
 ```
 *The executable will be placed in ./target/release/rc*
-
-<br>
-
-*If you want it on windows you need to remove everything related to termion, unix & reverse shell from the source since its not made to work with windows yet :)*
