@@ -22,6 +22,11 @@ Or with yay:
 yay -S rustcat
 ```
 
+### Funtoo
+```
+emerge net-analyzer/rustcat
+```
+
 <br>
 
 ### Compile yourself
