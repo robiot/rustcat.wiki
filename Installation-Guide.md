@@ -36,4 +36,4 @@ Download the source, cd into the dir and run
 ```
 cargo build --release
 ```
-*The executable will be placed in ./target/release/rc*
+*The executable will be placed in ./target/release/rcat*
