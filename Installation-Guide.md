@@ -8,7 +8,7 @@ cargo install rustcat
 
 ### Kali/Debian
 ```
-bash <(curl -s https://raw.githubusercontent.com/robiot/rustcat/main/install-scripts/debian-install.sh)
+bash <(curl -s https://raw.githubusercontent.com/robiot/rustcat/main/pkg/debian-install.sh)
 ```
 
 ### Arch
