@@ -50,6 +50,11 @@ rcat listen -ib 55660
 rcat listen -ie "/bin/bash -i" 55660
 ```
 
+### Listen to port 55660 on 0.0.0.0 with local interactive mode:
+```
+rcat listen -l 55660
+```
+
 ### Listen to port 55660 on specified IP (192.168.1.10) :
 ```
 rcat listen 192.168.1.10 55660
