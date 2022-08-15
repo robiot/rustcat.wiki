@@ -8,16 +8,10 @@ cargo install rustcat
 
 ### Kali/Debian
 ```
-bash <(curl -s https://raw.githubusercontent.com/robiot/rustcat/main/pkg/debian-install.sh)
+bash <(curl -s https://raw.githubusercontent.com/robiot/rustcat/master/pkg/debian-install.sh)
 ```
 
 ### Arch
-```
-git clone https://aur.archlinux.org/rustcat.git
-cd rustcat
-makepkg -si
-```
-Or with yay:
 ```
 yay -S rustcat
 ```
@@ -27,12 +21,15 @@ yay -S rustcat
 emerge net-analyzer/rustcat
 ```
 
-<br>
+<be>
+
+### Other
+Check for its portable version under release assets.
 
 ### Compile yourself
 To compile yourself
 
-Download the source, cd into the dir and run
+Download the source, cd into the dir, and run
 ```
 cargo build --release
 ```
