@@ -1,7 +1,7 @@
 Usage
 ------------------------
 ```
-rcat [FLAGS] [OPTIONS]
+rcat [SUBCOMMAND] [FLAGS] [OPTIONS]
 ```
 
 Examples:
